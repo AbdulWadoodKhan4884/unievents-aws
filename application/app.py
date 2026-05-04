@@ -5,6 +5,8 @@ import json
 import os
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = Flask(__name__)
